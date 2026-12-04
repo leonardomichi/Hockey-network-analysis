@@ -9,12 +9,12 @@
 #    gol_empoli_2526.csv            un gol per riga (marcatore, assist, partita, ...)
 #    presenze_empoli_2526.csv       chi era a referto in ogni partita
 #
-#  Uso:  Rscript analisi_rete_empoli.R      (pacchetto: igraph)
+#  Uso:  Rscript "analisi reti.R"     (pacchetto: igraph)
 # =============================================================================
 
 suppressPackageStartupMessages(library(igraph))
 set.seed(2526)
-setwd("/Users/leonardomichi/Desktop/instagram hockey")
+# Eseguire lo script dalla cartella che contiene i file CSV elencati sopra
 nodi     <- read.csv("nodi_empoli_2526.csv", stringsAsFactors = FALSE, encoding = "UTF-8")
 archi    <- read.csv("archi_assist_empoli_2526.csv", stringsAsFactors = FALSE, encoding = "UTF-8")
 gol      <- read.csv("gol_empoli_2526.csv", stringsAsFactors = FALSE, encoding = "UTF-8")
