@@ -7,3 +7,6 @@ Analisi degli assist tra compagni della mia squadra di hockey e relativa pubblic
 
 ## Dati
 I dati vengono dai tabellini ufficiali FISR della stagione 2025/26 (22 partite) e non sono inclusi. I file CSV richiesti sono elencati all'inizio dello script, che va eseguito dalla cartella che li contiene.
+
+## Licenza
+Il codice R è rilasciato con licenza MIT (file `LICENSE`).
